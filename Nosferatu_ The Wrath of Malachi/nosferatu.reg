@@ -1,0 +1,31 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Idol FX]
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Idol FX\Nosferatu]
+"Adapter"="0"
+"TextureQuality"="32"
+"TextureFiltering"="2"
+"AntiAlias"="8"
+"LevelGeometry"="2"
+"LevelTextures"="2"
+"ParticleDetail"="2"
+"SoundEnabled"="1"
+"Width"="1366"
+"Height"="768"
+"Depth"="32"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Idol FX]
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Idol FX\Nosferatu]
+"Adapter"="0"
+"TextureQuality"="32"
+"TextureFiltering"="2"
+"AntiAlias"="8"
+"LevelGeometry"="2"
+"LevelTextures"="2"
+"ParticleDetail"="2"
+"SoundEnabled"="1"
+"Width"="1366"
+"Height"="768"
+"Depth"="32"

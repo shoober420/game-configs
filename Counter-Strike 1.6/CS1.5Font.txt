@@ -1,0 +1,20 @@
+CS1.5 Font in 1.6
+
+Engine Font:
+
+copy TrackerScheme.res from "Half-Life\valve\resource" directory into "cstrike\resources"
+open TrackerScheme.res
+find "EngineFont"
+change "name" value to "MS Sans Serif"
+change "weight" value to "0"
+
+Scoreboard:
+
+open ClientScheme.res file in "Half-Life\cstrike\resources" directory
+find "Default"
+change "name" value to "MS Sans Serif"
+change "weight" value to "0"
+find "DefaultVerySmall"
+change "name" value to "MS Sans Serif"
+change "tall" value to "18"
+change "weight" value to "0"

@@ -1,7 +1,14 @@
+[url=https://www.youtube.com/user/shoober420]YouTube[/url]
+[url=https://rateyourmusic.com/~shoober420]RateYourMusic[/url]
+[url=https://imdb.com/user/ur189082332/?ref_=nv_usr_prof_2]IMDb[/url]
 [url=https://www.bandcamp.com/shoober420]Bandcamp[/url]
 [url=https://github.com/shoober420]GitHub[/url]
+[url=https://gitlab.com/shoober420]GitLab[/url]
 [url=https://gitlab.freedesktop.org/shoober420]GitLab Freedesktop[/url]
 [url=https://gitlab.gnome.org/shoober420]GitLab Gnome[/url]
+[url=https://aur.archlinux.org/account/shoober420]Arch User Repository[/url]
+[url=https://play.esea.net/users/410549]ESEA[/url]
+[url=https://www.faceit.com/en/players/shoober420]FACEIT[/url]
 
 [h1][b][u]Game Settings and Configs[/u][/b][/h1]
 
@@ -58,11 +65,11 @@ DPI: 400
 [b]---[/b][b][i]Init System[/i][/b]: runit
 [b]---[/b][b][i]File System[/i][/b]: xfs+noop
 [b]---[/b][b][i]Shell[/i][/b]: yash+dash
-[b]---[/b][b][i]Display Server[/i][/b]: wayland - x.org
+[b]---[/b][b][i]Display Server[/i][/b]:  x.org / wayland
 [b]---[/b][b][i]Window Manager[/i][/b]: sway - bspwm
 [b]---[/b][b][i]Terminal Emulator[/i][/b]: wayst - st [b](fg: #00ff7f) (bg: #000000)[/b]
-[b]---[/b][b][i]Font[/i][/b]:[url= https://en.m.wikipedia.org/wiki/File:IBM_Plex_Mono_sample.svg]IBM Plex Mono[/url]
-[b]---[/b][b][i]GTK Theme[/i][/b]: [url= https://github.com/grassmunk/Chicago95]chicago95[/url]
+[b]---[/b][b][i]Font[/i][/b]:[url=https://en.m.wikipedia.org/wiki/IBM_Plex]IBM Plex Mono[/url]
+[b]---[/b][b][i]GTK Theme[/i][/b]: [url=https://github.com/grassmunk/Chicago95]chicago95[/url]
 [b]---[/b][b][i]Taskbar[/i][/b]: lxpanel
 [b]---[/b][b][i]File Manager[/i][/b]: fff / pcmanfm
 [b]---[/b][b][i]Text Editor[/i][/b]: vim

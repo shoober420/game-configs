@@ -1,0 +1,1 @@
+-fullscreen -fsaa 8 -noipx -nojoy -nolan -noudp -noudp4 -noudp6 -refreshrate 60 -heapsize 5000000 -particles 262144
